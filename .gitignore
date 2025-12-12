@@ -1,2 +1,5 @@
 .env
 debug.log
+datadir
+tensorboard_logs
+trained_models
